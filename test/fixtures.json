@@ -1,0 +1,19 @@
+{
+  "sell-test": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "can_buy": true,
+    "can_sell": true,
+    "spend_sol": 0.1,
+    "tokens": 425191.367603,
+    "sol_back": 0.097133477,
+    "round_trip_loss_pct": 2.87,
+    "buy_impact_pct": 1.49,
+    "sell_impact_pct": 1.3,
+    "route": [
+      "Pump.fun Amm"
+    ],
+    "verdict": "sellable: a round trip costs under 10%",
+    "note": "A simulation only: nothing is bought or sold. Pool fees and price impact are included in the loss; a token with a transfer hook may still fail when sent.",
+    "source": "Jupiter's public quote API."
+  }
+}

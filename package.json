@@ -1,0 +1,48 @@
+{
+  "name": "memecoin-honeypot-checker",
+  "version": "1.0.0",
+  "description": "Honeypot check for Solana memecoins: quotes a 0.1 SOL buy and selling it straight back, so you know if you can sell and what the round trip costs. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-honeypot-checker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "honeypot",
+    "honeypot-checker",
+    "sell-test",
+    "rug-check",
+    "scam-detection",
+    "memecoin-safety",
+    "pumpfun-api",
+    "token-safety"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-honeypot-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
