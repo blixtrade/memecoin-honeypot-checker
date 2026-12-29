@@ -13,7 +13,7 @@ export function view(d) {
     'Can sell:  ' + yes(d.can_sell) + (d.can_sell === false ? '   <-- likely honeypot' : ''),
     'Round trip: spend ' + num(d.spend_sol, 3) + ' SOL, get back ' + num(d.sol_back, 4) + ' SOL (' + num(d.round_trip_loss_pct) + '% lost)',
     'Impact:    buy ' + num(d.buy_impact_pct) + '%, sell ' + num(d.sell_impact_pct) + '%',
-    'Verdict:   ' + d.verdict,
+    'Verdict:   ' + (d.verdict || '-'),
   ].join('\n');
 }
 
